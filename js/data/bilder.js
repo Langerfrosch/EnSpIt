@@ -1,0 +1,10 @@
+/* Bilder zu Wörtern: deutsches Wort ohne Artikel und Klammer = Emoji. Nur eindeutige Bilder. */
+(function (root) {
+  root.BILDER = Object.fromEntries(`Wasser=💧;Brot=🍞;Kaffee=☕;Milch=🥛;Apfel=🍎;Fleisch=🥩;Fisch=🐟;Haus=🏠;Tür=🚪;Fenster=🪟;Stuhl=🪑;Bett=🛏️;Schlüssel=🔑;Zug=🚆;Auto=🚗;Koffer=🧳;Flughafen=🛫;Strand=🏖️;Berg=⛰️;Fahrkarte=🎫;Hemd=👔;Hose=👖;Schuhe=👞;Jacke=🧥;Hand=✋;Bein=🦵;Arzt=🧑‍⚕️;Regen=🌧️;Sonne=☀️;Schnee=❄️;Wind=💨;Baum=🌳;
+Banane=🍌;Orange=🍊;Zitrone=🍋;Traube=🍇;Erdbeere=🍓;Birne=🍐;Pfirsich=🍑;Ananas=🍍;Wassermelone=🍉;Kirsche=🍒;Tomate=🍅;Kartoffel=🥔;Zwiebel=🧅;Knoblauch=🧄;Karotte=🥕;Gurke=🥒;Salat=🥬;Pilz=🍄;Mais=🌽;Ei=🥚;Käse=🧀;Butter=🧈;Reis=🍚;Nudeln=🍝;Salz=🧂;Honig=🍯;Hähnchen=🍗;Löffel=🥄;Messer=🔪;Pfanne=🍳;
+Hund=🐕;Katze=🐈;Pferd=🐎;Kuh=🐄;Schwein=🐖;Schaf=🐑;Ziege=🐐;Huhn=🐔;Vogel=🐦;Maus=🐁;Kaninchen=🐇;Bär=🐻;Wolf=🐺;Löwe=🦁;Affe=🐒;Schlange=🐍;Schildkröte=🐢;Biene=🐝;Spinne=🕷️;Hai=🦈;Auge=👁️;Ohr=👂;Nase=👃;Mund=👄;Zahn=🦷;Zunge=👅;Arm=💪;Herz=❤️;Fuß=🦶;Blut=🩸;Knochen=🦴;
+Polizist=👮;Feuerwehrmann=🧑‍🚒;Koch=🧑‍🍳;Bauer=🧑‍🌾;Mechaniker=🧑‍🔧;Künstler=🧑‍🎨;Schule=🏫;Krankenhaus=🏥;Kirche=⛪;Brücke=🌉;Ampel=🚦;Kino=🎬;Tankstelle=⛽;Fabrik=🏭;Haltestelle=🚏;Schwimmbad=🏊;Sofa=🛋️;Spiegel=🪞;Seife=🧼;Besen=🧹;Eimer=🪣;Steckdose=🔌;Kleid=👗;T-Shirt=👕;Hut=👒;Mütze=🧢;Socken=🧦;Stiefel=👢;Schal=🧣;Brille=👓;Uhr=⌚;Ring=💍;Tasche=👜;Geldbeutel=👛;Regenschirm=☂️;Handschuhe=🧤;
+Insel=🏝️;Wüste=🏜️;Blume=🌷;Mond=🌙;Stern=⭐;Wolke=☁️;Feuer=🔥;Erde=🌍;Fußball=⚽;Fahrrad=🚲;Musik=🎵;Gitarre=🎸;Buch=📖;Zeitung=📰;Foto=📷;Geschenk=🎁;Feier=🎉;Spielzeug=🧸;Hammer=🔨;Schraubenzieher=🪛;Säge=🪚;Schraubenschlüssel=🔧;Leiter=🪜;Schaufel=🪏;Holz=🪵;Computer=🖥️;Tastatur=⌨️;Laptop=💻;Drucker=🖨️;
+Batterie=🔋;Glühbirne=💡;Ziegel=🧱;Lastwagen=🚚;Tablette=💊;Pflaster=🩹;Krankenwagen=🚑;Eis=🍦;Kuchen=🍰;Wein=🍷;Bier=🍺;Suppe=🍲;Saft=🧃;Flugzeug=✈️;Schiff=🚢;Bus=🚌;Motorrad=🏍️;U-Bahn=🚇;Fußgänger=🚶;Handy=📱;Brief=✉️;Paket=📦;Bleistift=✏️;Kreditkarte=💳;Kreis=⚪;Deutschland=🇩🇪;Spanien=🇪🇸;Italien=🇮🇹;Frankreich=🇫🇷;England=🏴󠁧󠁢󠁥󠁮󠁧󠁿;Polen=🇵🇱;Türkei=🇹🇷;Schweiz=🇨🇭;Österreich=🇦🇹;Mexiko=🇲🇽`.replace(/\n/g, '').split(';').map(x => x.split('=')));
+  delete root.BILDER.Schaufel; // neues Zeichen, fehlt auf vielen Handys
+})(typeof window !== 'undefined' ? window : globalThis);
